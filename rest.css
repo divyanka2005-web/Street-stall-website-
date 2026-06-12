@@ -1,0 +1,102 @@
+*{
+margin:0;
+padding:0;
+}
+body{
+    background: #f8f4ee;
+    color:#333;
+    background-image: url(im.jpg);
+    background-size: cover;
+}
+header h1
+{
+text-align:center;
+font-family: Georgia, 'Times New Roman', Times, serif;
+background: hsl(327, 95%, 15%);;
+color:white;
+ margin-left: 200px;
+ margin-right: 250px;
+ padding-left: 17px;
+ border-radius:40px ;
+ border-color 5px white solid ;
+height: 50px;
+width: 1000px;
+}
+header p
+{
+color:rgb(221, 62, 13);
+font-style: normal;
+font-family: Georgia, 'Times New Roman', Times, serif;
+font-weight: bolder;
+text-shadow: #333;
+text-decoration-color: brown;
+text-align: center;
+font-size: larger;
+}
+h2
+{
+
+           position:fixed;
+           bottom:100px;
+           left:150px;
+            box-shadow: 0 4px 8px
+            rgba(0,0,0,0,2);
+            text-align:center;
+            font-weight:300;
+            font-family: arial;
+        
+}
+li
+{
+    list-style-type:disc;;
+    text-align: justify;
+    color:rgba(248, 247, 247, 0.925);
+}
+#one
+{
+    height:200px;
+    width:200px;
+    border-radius:50%;
+    position:fixed;
+    right:400px;
+background-image: url(cake.jpg);
+background-size: cover;}
+    
+
+#two
+{
+    height:200px;
+    width:200px;
+    border-radius:50%;
+    position:fixed;
+    right:150px;
+    background-image: url(cf.jpg);
+background-size: cover;
+}
+
+    #three
+{
+     height:200px;
+    width:200px;
+    border-radius:50%;
+    position:fixed;
+    right:400px;
+background-image: url(milkshake.jpg);
+background-size: cover;}
+
+
+div{
+
+  padding:40px;
+  text-align:right;
+  height: 80px;
+  width: 80;
+  position:absolute;
+  right:0px;
+  font-size: larger;
+  font-style: normal;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-weight: bolder;
+  color: black;
+  background-color: ;
+}
